@@ -13,6 +13,38 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "竞逐黄浦江畔 2026高百接力赛总决赛上海开跑",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/ba816870-32ff-4ff0-9410-836b16b3c542_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "2026国际友谊小姐全球总决赛颁奖盛典在四川成都举行",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/899b4f82-5fcd-41c8-bd9f-913ffddb7db8_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "长征六号丙遥三运载火箭发射成功",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/11-29/U893P4T8D10739548F107DT20261129125014.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "重庆无人机灯光秀演绎史前恐龙奇幻世界",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/91d31eb0-91bb-45c0-85cd-1934d6997f80_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "贵州从江：云海漫侗寨 山村美如画",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/b8570a3b-67eb-436a-8992-cd3ea693b255_zsite.jpg",
         "subtitle": "  "
@@ -295,38 +327,6 @@
       "slide": {
         "title": "舞剧《天工开物》在海南省歌舞剧院上演",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261128/73e0d1d3-330c-4e4a-91c5-f65f7a46f462_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "云南保山永子“浴火重生”滴制千年弈脉",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261128/9c8948ae-1b61-42d7-a112-8c48c484528a_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "当机器人“遇上”无人机 2026香港AI科普周开幕",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/11-28/U574P4T8D10739101F107DT20261128083230.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "多件周秦汉唐文物亮相广西南宁",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261127/74903d43-343c-4468-a1da-cab91e6dc823_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "初冬西湖层林染 锦绣江南入画来",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261127/98ade742-5bb0-49d2-bb80-823d035521e9_zsite.JPG",
         "subtitle": "  "
       }
     }
