@@ -7,7 +7,23 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-11-28"
+        "subtitle": "2026-11-29"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国队晋级2027年世界棒球12强赛",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/389330eb-4307-4d0f-9273-0c788af86ebd_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "美国纽约举行第100届梅西百货感恩节大游行",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/11-29/U893P4T8D10739480F107DT20261129085452.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -311,22 +327,6 @@
       "slide": {
         "title": "河南漯河：探访贾湖遗址博物馆",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261127/a68d9cf1-79d2-4484-a61f-816c87c092ea_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "青海丝路文物与瞿昙寺壁画展在青海乐都举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261127/4e41d865-f6ee-4423-810d-ba240dd20f1e_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "福州：校园招聘会助大学生就业",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261127/df13f993-ce56-486a-9a03-c134f508091f_zsite.JPG",
         "subtitle": "  "
       }
     }
