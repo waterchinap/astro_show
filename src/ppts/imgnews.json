@@ -7,7 +7,31 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-11-29"
+        "subtitle": "2026-11-30"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "【中新画报】跟着候鸟飞“阅”大美河山",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/11-30/U1066P4T8D10739833F107DT20261130091508.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/11-30/U574P4T8D10739823F107DT20261130084747.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/11-30/U574P4T8D10739816F107DT20261130075314.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -303,30 +327,6 @@
       "slide": {
         "title": "西藏自治区第十一次党代会在拉萨开幕",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261128/6c908d7e-c1fa-4ea3-90a2-5a53810468d5_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短道速滑世界巡回赛上海站：中国队获得女子3000米接力赛铜牌",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261128/31af1ced-a2c9-4da5-aefe-e9a5d6bc2528_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "四川成都：“珠玑玉佩的时光叙事”特展吸引参观者",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261128/452f5498-f14d-4079-849d-072175357cb0_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026世界湾区帆船赛在深圳鸣笛启航",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261128/6ef76d57-c5ac-4623-8d68-105e5fbb6606_zsite.jpeg",
         "subtitle": "  "
       }
     }
