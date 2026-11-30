@@ -13,6 +13,46 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "鎏金梧桐映长江 重庆广阳岛初冬如画",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/718132e5-a69e-4ff9-8b86-a7f536071153_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西第十一届残运会暨第六届特奥会开赛",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/c367a026-f3f8-4a19-98cb-fc239f055b05_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "共饮一江水 彼此情无限 第二十一届中缅胞波狂欢节在云南瑞丽开幕",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/be1b38d7-b9bc-4610-ad21-74c988ced091_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "雄忻高铁河北段进入联调联试阶段",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/11-30/U1132P4T8D10740042F107DT20261130142805.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "国际刑警组织第94届全体大会在香港开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/11-30/U1132P4T8D10740021F107DT20261130133125.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "国际著名小提琴家姚珏携香港弦乐团奏响海口",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/fb364105-a1cd-4bbe-9353-cd414fdfe582_zsite.jpg",
         "subtitle": "  "
@@ -287,46 +327,6 @@
       "slide": {
         "title": "国际乒联混团世界杯：中国队战胜巴西队取得开门红",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/d0400a81-ab5f-46fc-8c6a-1418acb599db_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "竞逐黄浦江畔 2026高百接力赛总决赛上海开跑",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/ba816870-32ff-4ff0-9410-836b16b3c542_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026国际友谊小姐全球总决赛颁奖盛典在四川成都举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/899b4f82-5fcd-41c8-bd9f-913ffddb7db8_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "长征六号丙遥三运载火箭发射成功",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/11-29/U893P4T8D10739548F107DT20261129125014.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "重庆无人机灯光秀演绎史前恐龙奇幻世界",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/91d31eb0-91bb-45c0-85cd-1934d6997f80_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "贵州从江：云海漫侗寨 山村美如画",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/b8570a3b-67eb-436a-8992-cd3ea693b255_zsite.jpg",
         "subtitle": "  "
       }
     }
