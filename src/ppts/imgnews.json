@@ -13,6 +13,30 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "河南兰考黄河滩现“鸟中大熊猫”黑鹳",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/14d90a6c-52ba-4dd7-822a-fa54a38678fb_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "瑞丽江畔中缅边民风情展演巡游展示“胞波”情深",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/ddd62c71-a563-486b-9fab-46af37ef92b0_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "联合国教科文组织第21届非遗大会在福建厦门开幕",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/190fae68-de99-448d-9ed9-2fa3cd7850a7_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "MotoGP瓦伦西亚大奖赛正赛举行",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/11-30/U1132P4T8D10740177F107DT20261130180345.jpg",
         "subtitle": "  "
@@ -303,30 +327,6 @@
       "slide": {
         "title": "国际乒联混团世界杯：中国香港队战胜瑞典队",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/1c0ad727-5cea-4d7c-9c94-fe8998bff57e_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "缅怀逝者铭记历史 南京大屠杀死难者家庭祭告活动举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/e80e7ad4-df26-46db-9130-09b4767d9dfd_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "初冬时节 南京莫愁湖色彩斑斓铺展园林画卷",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/12430d3c-86cb-427c-9759-716dc753155a_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "400多款文创产品亮相青海西宁",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/18ee669d-05d6-4b68-9101-f6fa512ff3d8_zsite.JPG",
         "subtitle": "  "
       }
     }
