@@ -13,6 +13,62 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "我国成功发射天罡系统01组卫星",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U574P4T8D10740531F107DT20261201121114.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "哈尔滨中央大街人行地下通道“暖心四件套”提质升级",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/a91d89ba-0897-4e37-ab8a-cc6082e5be14_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "江西永修：鄱阳湖湿地日出伴候鸟翔集",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/b8433317-6c3b-4b65-beb1-addd4f74b376_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "爱沙尼亚已关闭与俄罗斯所有公路口岸",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U855P4T8D10740443F107DT20261201101821.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "厦金大桥（厦门段）海上主线桥年底通车 将构建起对台海陆空立体交通网络",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/5b0271b4-619e-4ac5-b270-9809ea401527_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "古城南京邂逅初冬 鎏金银杏拥抱鼓楼",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-01/U1132P4T8D10740427F107DT20261201101752.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "墨西哥东南部发生6.8级地震 多地有震感",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U855P4T8D10740408F107DT20261201093827.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "换轮通关 万里互通——首趟中蒙俄国际旅客列车运行纪实",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U574P4T8D10740369F107DT20261201075029.jpg",
         "subtitle": "  "
@@ -271,62 +327,6 @@
       "slide": {
         "title": "男篮世预赛中国队不敌黎巴嫩队",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/11-30/U1132P4T8D10739896F107DT20261130100557.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "法国武术爱好者走进河北深州 感悟形意拳里的东方哲思",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/96899d9e-7a42-48a4-befa-80c561c9c713_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广东新会：游客体验茶枝柑采摘",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/1488acb4-8a05-45ac-a7c5-ace4881bb096_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "传承西游经典 六小龄童读者见面会走进雄安",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/7cf5fc20-5205-46a5-a28e-22d4cc3ed963_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【中新画报】跟着候鸟飞“阅”大美河山",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/11-30/U1066P4T8D10739833F107DT20261130091508.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/11-30/U574P4T8D10739823F107DT20261130084747.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/11-30/U574P4T8D10739816F107DT20261130075314.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "宁夏银川：山野间飘起“咖啡香”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261129/baecf291-d1bf-47ea-ad4e-9458c93282c9_zsite.jpg",
         "subtitle": "  "
       }
     }
