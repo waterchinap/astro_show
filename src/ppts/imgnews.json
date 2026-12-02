@@ -7,7 +7,175 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-01"
+        "subtitle": "2026-12-02"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：澳大利亚选手拉尼·帕利斯特摘女子400米自由泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741094F107DT20261202091808.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西区运会暨残特奥会开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741089F107DT20261202090919.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "“石语——青田石雕艺术展”亮相巴黎",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741085F107DT20261202090105.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池世锦赛：张雨霏晋级女子50米蝶泳决赛",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741083F107DT20261202085920.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：法国选手莱昂·马尔尚摘男子200米混合泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741079F107DT20261202084519.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "美国知名投资人沃伦·巴菲特去世 终年96岁",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741075F107DT20261202083230.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：李冰洁摘女子400米自由泳铜牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741072F107DT20261202080329.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：余依婷摘女子200米混合泳银牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741071F107DT20261202075740.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741068F107DT20261202074028.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "基层血透室开到“家门口” 贵州山区民众看病更便捷",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/ab77f9c6-7450-4f63-b4cf-c0240cec2c67_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "青海丹噶尔古城：茶马商都文脉悠长",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/285214da-96d8-4e05-9ff3-38f5f679e6fb_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "云南勐腊国门医院守护中老边民健康",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/db2f63c3-f112-4122-bf3f-5780105547ff_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中外嘉宾探访金陵古迹 感受南京千年文脉",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/110173fb-d49f-420c-b2c2-edfcf2465e14_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "浙江最大机场扩容升级 多项智能化服务亮相",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/3e9ca352-4f37-4bf3-8e96-59cbceb0ab7e_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "小小轴承连世界 河北馆陶擦亮“中国轻工轴承之乡”名片",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/da8e7764-8e54-4ce2-9ee1-7569dd74dd9f_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "河南郑州：银杏落叶铺就“黄金步道”",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/ce0285b1-6ca7-450e-a7ce-dd01133d0d98_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "街巷、古寺披金装 长沙银杏迎观赏热潮",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/d9a970c9-580e-4f48-bab0-01b670710207_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "探访四川西昌600余年历史的建昌古城 古韵街巷焕新生",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/47e989b1-befc-449e-8a9c-6395d54b7aac_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广东侨乡新会迎来茶枝柑采摘加工旺季",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/7b0290e7-55c9-4211-b88d-72d9b9f5687c_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "20家海外华文媒体走进云南芒市轩岗乡 品读中缅边境侨乡文脉",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/77dcd091-e455-4d63-a9ab-968e587a8cde_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "浙江杭州：国家宪法日临近 市民游客了解宪法",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/02afdb41-02db-4e3c-877d-b65da9d002dd_zsite.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -159,174 +327,6 @@
       "slide": {
         "title": "银杏“扮靓”上海街头“绘就”独特风景",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/f500598e-73ba-4c26-ab4a-047842801880_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "上海地铁票价时隔21年调整 12月1日起实施",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/41e7d5ba-f609-4c48-9641-9c0c7f216b5f_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国空军歼-16飞抵珠海",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U1067P4T8D10740648F107DT20261201152602.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国空军八一飞行表演队飞抵珠海",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-01/U1067P4T8D10740639F107DT20261201151816.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "秦岭腹地彩林绚烂 晨雾缭绕美如仙境",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/f7e278ea-b556-43a6-ac76-d9406810b61c_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "初冬时节 重庆中央公园银杏尽染金黄引游客",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/bd1aacaf-b7fd-47dd-b85e-d762c8c80b2b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【图片故事】河南郑州：一间“无声面馆”里的烟火日常",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U855P4T8D10740591F107DT20261201155006.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西三江：薯粉飘香富农家",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/dc0f6a0d-53a2-442b-a7c3-919ecd9cf1a4_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "安徽宁国：落羽杉湿地公园 日出云雾缭绕",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U855P4T8D10740556F107DT20261201134445.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "我国成功发射天罡系统01组卫星",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U574P4T8D10740531F107DT20261201121114.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "哈尔滨中央大街人行地下通道“暖心四件套”提质升级",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/a91d89ba-0897-4e37-ab8a-cc6082e5be14_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "江西永修：鄱阳湖湿地日出伴候鸟翔集",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/b8433317-6c3b-4b65-beb1-addd4f74b376_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "爱沙尼亚已关闭与俄罗斯所有公路口岸",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U855P4T8D10740443F107DT20261201101821.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "厦金大桥（厦门段）海上主线桥年底通车 将构建起对台海陆空立体交通网络",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261201/5b0271b4-619e-4ac5-b270-9809ea401527_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "古城南京邂逅初冬 鎏金银杏拥抱鼓楼",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-01/U1132P4T8D10740427F107DT20261201101752.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "墨西哥东南部发生6.8级地震 多地有震感",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U855P4T8D10740408F107DT20261201093827.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "换轮通关 万里互通——首趟中蒙俄国际旅客列车运行纪实",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U574P4T8D10740369F107DT20261201075029.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "“公心传薪——钱锺书杨绛伉俪捐赠展”即将在中国国家博物馆开展",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-01/U574P4T8D10740363F107DT20261201073043.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "南非约翰内斯堡：田间采收忙",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/11-30/U1067P4T8D10740339F107DT20261130224244.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "西双版纳千年哈尼族服饰迭代“出圈”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/273308b4-57dc-45c0-a9b2-44207703b53b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "王沪宁主持召开全国政协主席会议",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/11-30/U1067P4T8D10740315F107DT20261130220117.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：中国队8比1胜中国香港队",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261130/868b11fa-0297-4531-b3f0-80985fcb1649_zsite.jpg",
         "subtitle": "  "
       }
     }
