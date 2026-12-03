@@ -7,7 +7,111 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-02"
+        "subtitle": "2026-12-03"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十届巴黎中国戏曲节揭幕",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10741770F107DT20261203090012.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "短池游泳世锦赛：澳大利亚选手帕利斯特摘女子800米自由泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741766F107DT20261203083101.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "主题摄影和短视频大赛：俄罗斯民众讲述心中的中国",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741763F107DT20261203082652.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "短池游泳世锦赛：唐钱婷打破女子100米蛙泳世界纪录 晋级决赛",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741762F107DT20261203082017.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "短池游泳世锦赛：美国选手柯赞摘女子100米仰泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741756F107DT20261203075634.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "短池游泳世锦赛：徐嘉余打破男子100米仰泳亚洲纪录获得铜牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741754F107DT20261203074658.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "短池游泳世锦赛：李冰洁摘女子800米自由泳银牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741751F107DT20261203074010.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "西藏拉萨色拉寺点燃酥油灯 迎来“色拉协曲”传统宗教活动",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1067P4T8D10741723F107DT20261202223226.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "贵州石阡冬日美景 美丽乡村魅力尽显",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/97c6e5c6-2315-4466-8e52-b18c232f0e00_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "3D科普动画电影《原始人出没》全国启幕礼在北京举行",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-02/U1067P4T8D10741708F107DT20261202221905.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "福建宁德：绳索操纵狮子——“中华一绝”霍童线狮",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/e97c5385-6c1a-4461-9d9b-6d3aaf8f1e7a_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "海口美兰国际机场开展“平安美兰2026”应急救援综合演练",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/700093d0-6163-47ef-8ea5-680f5a5744ce_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国成功发射迪迩六号、迪迩十一号空间试验器组合体",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1067P4T8D10741676F107DT20261202213131.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -223,110 +327,6 @@
       "slide": {
         "title": "歼-16在珠海进行场地适应性训练",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/8b9901ca-15d2-450a-9e99-931093879664_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "运-20B、运油-20A在珠海进行场地适应性训练",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/faa46fbb-49e2-41bc-9e9f-a85b98cd95e4_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西区运会暨残特奥会开幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/655a0882-b343-48d8-91c4-67bd148266a9_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国空军八一飞行表演队在珠海进行场地适应性训练",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-02/U1066P4T8D10741299F107DT20261202142540.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "首颗“雄安造”卫星已在轨运行超百天 京雄协同迈向“多星批产”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/f4bbe75c-b6a0-44e4-9849-5b5739ccd1f5_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "“中餐”申遗成功 沙县小吃制作技艺参与申报",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/683e9285-18dc-484e-bbb5-fa0c232baec9_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：中国队战胜英国队",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-02/U1066P4T8D10741128F107DT20261202102101.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国队2比4不敌塞尔维亚队 无缘U17男足世界杯16强",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741124F107DT20261202095926.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【这个城市有点潮】内蒙古额济纳：航天员的出发厅，也是到达厅",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U855P4T8D10741109F107DT20261202093812.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：澳大利亚选手拉尼·帕利斯特摘女子400米自由泳金牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741094F107DT20261202091808.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西区运会暨残特奥会开幕",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741089F107DT20261202090919.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "“石语——青田石雕艺术展”亮相巴黎",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741085F107DT20261202090105.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池世锦赛：张雨霏晋级女子50米蝶泳决赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741083F107DT20261202085920.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：法国选手莱昂·马尔尚摘男子200米混合泳金牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U574P4T8D10741079F107DT20261202084519.jpg",
         "subtitle": "  "
       }
     }
