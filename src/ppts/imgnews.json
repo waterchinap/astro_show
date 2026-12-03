@@ -13,6 +13,38 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "国家宪法日将至 河北小学生探“检”学“宪”",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/6e5b0a3b-f6bf-4108-aa94-a53a066384c3_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "漳州古城：古韵留存 文脉不息",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/3f25a7c1-43b5-4611-b1fd-8736549da1ef_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "“哈尔滨冰雪大世界”号动车组列车在哈尔滨首发开行",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10741950F107DT20261203143236.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "【图片故事】香港的夜色，是霓虹的颜色",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10741878F107DT20261203134901.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "苏州：初冬“秋色”映姑苏 行道树霜染如花",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10741868F107DT20261203111340.jpg",
         "subtitle": "  "
@@ -295,38 +327,6 @@
       "slide": {
         "title": "安徽合肥：军事比武淬尖兵",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1067P4T8D10741409F107DT20261202161010.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：唐钱婷排名第一晋级女子100米蛙泳半决赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741408F107DT20261202161006.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【时光印象】一錾一锤——探访福建宁德畲族银饰制作技艺",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741404F107DT20261202171921.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "安徽合肥：少年登台唱大戏 国粹薪火进校园",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/a55eb394-f53d-4002-a19f-15784bdc8daa_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "白鹤、东方白鹳现身 江西鄱阳湖迎来候鸟越冬高峰",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/9ab95551-0560-4ee5-8e59-fcb8e978f9ac_zsite.jpg",
         "subtitle": "  "
       }
     }
