@@ -13,6 +13,30 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "苏州：初冬“秋色”映姑苏 行道树霜染如花",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10741868F107DT20261203111340.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "福建宁德：千年古镇霍童 传统生活气息延续至今",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/a09568ad-fa3d-4c93-bfed-7bf2ab2cb0da_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "强风暴侵袭美国南加州 树木倒伏车辆被淹",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U1066P4T8D10741814F107DT20261203101841.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "第十届巴黎中国戏曲节揭幕",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10741770F107DT20261203090012.jpg",
         "subtitle": "  "
@@ -303,30 +327,6 @@
       "slide": {
         "title": "白鹤、东方白鹳现身 江西鄱阳湖迎来候鸟越冬高峰",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/9ab95551-0560-4ee5-8e59-fcb8e978f9ac_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京城市图书馆举办京剧非遗展",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741351F107DT20261202150312.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "歼-11BS在珠海进行场地适应性训练",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1066P4T8D10741326F107DT20261202145123.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "歼-16在珠海进行场地适应性训练",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/8b9901ca-15d2-450a-9e99-931093879664_zsite.jpg",
         "subtitle": "  "
       }
     }
