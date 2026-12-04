@@ -7,7 +7,87 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-03"
+        "subtitle": "2026-12-04"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "马来西亚东海岸铁路商业运营进入倒计时",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-04/U574P4T8D10742436F107DT20261204083611.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：法国选手莱昂·马尔尚摘男子200米蝶泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-04/U574P4T8D10742435F107DT20261204082931.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：唐钱婷摘女子100米蛙泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-04/U574P4T8D10742434F107DT20261204081821.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "黄仁勋出席美国参议院听证会",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-04/U574P4T8D10742431F107DT20261204080020.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：张展硕摘男子400米自由泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-04/U574P4T8D10742429F107DT20261204075256.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国排球超级联赛：北京越野男排0比3不敌保定沃隶男排",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-04/U574P4T8D10742425F107DT20261204073545.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国队进行短道速滑世巡赛北京站赛前训练",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U1067P4T8D10742375F107DT20261203224138.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中老铁路开通五周年：大通道架起两国经贸民心大桥",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/01466f16-051f-412b-85cb-348edfb1b839_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广州：“家书意万重——暨南大学·华南师范大学侨批文化联展”吸引参观者",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/841b3fd1-9f00-46ad-ab2c-9e27186fe15a_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "福建福州举办侨批主题展",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/d0d248e0-ad9d-432d-92b4-517855a24c6e_zsite.jpeg",
+        "subtitle": "  "
       }
     },
     {
@@ -247,86 +327,6 @@
       "slide": {
         "title": "主题摄影和短视频大赛：俄罗斯民众讲述心中的中国",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741763F107DT20261203082652.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短池游泳世锦赛：唐钱婷打破女子100米蛙泳世界纪录 晋级决赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741762F107DT20261203082017.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短池游泳世锦赛：美国选手柯赞摘女子100米仰泳金牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741756F107DT20261203075634.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短池游泳世锦赛：徐嘉余打破男子100米仰泳亚洲纪录获得铜牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741754F107DT20261203074658.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短池游泳世锦赛：李冰洁摘女子800米自由泳银牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-03/U574P4T8D10741751F107DT20261203074010.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "西藏拉萨色拉寺点燃酥油灯 迎来“色拉协曲”传统宗教活动",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1067P4T8D10741723F107DT20261202223226.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "贵州石阡冬日美景 美丽乡村魅力尽显",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/97c6e5c6-2315-4466-8e52-b18c232f0e00_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "3D科普动画电影《原始人出没》全国启幕礼在北京举行",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-02/U1067P4T8D10741708F107DT20261202221905.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "福建宁德：绳索操纵狮子——“中华一绝”霍童线狮",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/e97c5385-6c1a-4461-9d9b-6d3aaf8f1e7a_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "海口美兰国际机场开展“平安美兰2026”应急救援综合演练",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261202/700093d0-6163-47ef-8ea5-680f5a5744ce_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国成功发射迪迩六号、迪迩十一号空间试验器组合体",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-02/U1067P4T8D10741676F107DT20261202213131.jpg",
         "subtitle": "  "
       }
     }
