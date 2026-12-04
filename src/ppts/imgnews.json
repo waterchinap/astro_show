@@ -13,6 +13,30 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "近百只东方白鹳飞抵江西九江八里湖水域",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/0eda0a45-7ee6-403b-8a2f-c95d775bc1d3_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西区运会蹼泳青少年化身“人鱼”水中竞速",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/c9c7ddf8-eaff-4766-925c-2f9b2f8b68ac_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "福建霞浦：“光影变现”——一湾霞色带火一个村",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/310cd202-ccdd-4fa9-b652-8a54461a6995_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "大湾区文化艺术节广州收官 音乐会版《茶花女》压轴上演",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/7fa6bdee-9eb2-470d-98c8-74beb8299b9d_zsite.jpg",
         "subtitle": "  "
@@ -303,30 +327,6 @@
       "slide": {
         "title": "湖北武汉：城市桥下空间“变身”市民乐园",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/31387fe0-b504-47f8-957f-cc8094c6cd5b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：中国香港队不敌韩国队",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-03/U1132P4T8D10742016F107DT20261203161328.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国家宪法日将至 河北小学生探“检”学“宪”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/6e5b0a3b-f6bf-4108-aa94-a53a066384c3_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "漳州古城：古韵留存 文脉不息",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261203/3f25a7c1-43b5-4611-b1fd-8736549da1ef_zsite.JPG",
         "subtitle": "  "
       }
     }
