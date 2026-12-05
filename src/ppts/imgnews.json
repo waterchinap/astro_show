@@ -13,6 +13,46 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "四川峨眉山：首届无人机竞演大会启幕 上万民众观演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/64c86c17-e82d-404c-af92-4459afedbd93_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "海外华文媒体代表福建柘荣体验竹钉鼓制作技艺",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/bb74f594-c339-40ff-9291-b8f5ce8d9219_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "福建柘荣：百年山茶油作坊 老技艺走出新路子",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/ec785125-7224-41d6-add2-8d9570293bca_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广州国际灯光节启幕 海丝古埠光影场景引游人",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/22e9b2da-b559-4d56-b0e7-7af3d2d5bd67_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "8000跑者共赴2026上海马拉松健身跑之约",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/f1298082-6919-4fde-8608-c17da2b0c27e_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "新版京剧《大唐贵妃》亮相上海大歌剧院",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/655426c4-077d-4baf-9f8c-d6dafcf303d0_zsite.JPG",
         "subtitle": "  "
@@ -287,46 +327,6 @@
       "slide": {
         "title": "歼-35A在珠海进行场地适应性训练",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/8c22f0a7-0b04-4e69-8721-b5ae8c2dea36_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026中药供应链博览会在山西太原启幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/018abc00-7f77-4461-a2d7-3f3e63d2270b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "哈尔滨迎降雪 “糖霜”大熊猫上线",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/b60cca54-a0ad-4bb4-98fc-6d15e3862e9b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "近百只东方白鹳飞抵江西九江八里湖水域",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/0eda0a45-7ee6-403b-8a2f-c95d775bc1d3_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西区运会蹼泳青少年化身“人鱼”水中竞速",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/c9c7ddf8-eaff-4766-925c-2f9b2f8b68ac_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "福建霞浦：“光影变现”——一湾霞色带火一个村",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/310cd202-ccdd-4fa9-b652-8a54461a6995_zsite.jpeg",
         "subtitle": "  "
       }
     }
