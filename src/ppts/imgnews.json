@@ -13,8 +13,88 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "上海局部地区气温突破30℃",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/293366e4-f9bf-43d8-8d86-774ab06c8e04_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "香港举行“香港残奥日2026” 促进伤健共融",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/805135ac-0d2d-485f-a881-8494b38bc38f_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "鄂尔多斯民歌博物馆吸引游客",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/b8191503-072a-47ab-9f4a-d32f7a7f537d_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "超跑集结秀车姿 南京老机场跑道邂逅汽车文化",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/7029cbfb-534c-4090-af00-86418d3a2577_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "青海西宁迎来降雪",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/f0637cce-3f35-4a26-9b9b-3bc5a37f98d0_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京降雪 民众天坛公园赏雪景",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743769F107DT20261206173710.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京市民感受冬日周末轻松氛围",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743756F107DT20261206172418.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国海军055型驱逐舰183舰名称为珠海舰",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/67ed8a35-f9fa-4f7f-927a-e2451e8687d3_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西三江：欢乐过侗年 劲炫民族风",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/4c071a5e-dd70-486a-afef-8f4c30d99cea_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "巴西首届华人电商生态展：侨二代“上新” 生意经“迭代”",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743733F107DT20261206163545.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "北京迎来降雪天气",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743687F107DT20261206144706.jpg",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-06/U1066P4T8D10743687F107DT20261206180127.jpg",
         "subtitle": "  "
       }
     },
@@ -23,6 +103,14 @@
       "slide": {
         "title": "冬日限定浪漫！雪落天坛意境超绝",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743673F107DT20261206141736.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "无人机灯光秀点亮重庆夜空 巴西球星卡卡遇见“光影卡卡”",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/8c367623-18e7-4c70-a0fd-a11b086330d6_zsite.jpg",
         "subtitle": "  "
       }
     },
@@ -239,94 +327,6 @@
       "slide": {
         "title": "贵州从江：乡村斗牛引客来",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/5d75aa55-f1e9-41e3-860d-d428dfeaf76f_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "西藏那曲：藏羚羊驰骋羌塘草原",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/7ed847fd-f984-4c29-812d-f6cdfff9fc15_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026—2027赛季国际雪联单板滑雪平行项目世界杯（美林站）开赛",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/06f07859-e095-417d-923c-755ac021eb5d_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "“中国芦柑之乡”福建顺昌迎柑橘丰收季 鲜果远销海外",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/03d3e212-dc6b-40ce-8f86-b91dfee18803_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "张雪机车工厂开工活动暨越野摩托车公开赛在渝举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/9bbca70d-5347-4452-848d-d58610deec7c_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "长春“冰雪假期” 开启 少年雪场逐冰嬉雪",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/79aacd6d-c509-4ff4-ad76-089693254ff4_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：日本队战胜韩国队",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/5287e38a-b6ca-44dd-a073-13707897e679_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "千余名新兵实弹射击",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743405F107DT20261205184305.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026年郑州—卢森堡“空中丝绸之路” 国际合作论坛在郑州举办",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/5dad3a5e-3b73-4d2c-9045-e0f8c919f952_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026闽台陈靖姑民俗文化交流暨陈靖姑文化海丝行活动在福州启幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/4ff15ae3-c5e1-4902-a36a-683406f69e4f_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第21届非遗大会：“中国时刻”精彩上演",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/7363860f-51f3-4aba-85a5-134c32a16b4e_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "沈海高速福鼎段隧道着火事故致26人死亡",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743387F107DT20261205190613.jpeg",
         "subtitle": "  "
       }
     }
