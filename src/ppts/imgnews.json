@@ -7,7 +7,47 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-05"
+        "subtitle": "2026-12-06"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：北京首钢队战胜北京控股队",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743589F107DT20261206092153.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "大跳台世界杯北京站：金容西排名单板滑雪大跳台女子组第四",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743584F107DT20261206090121.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "大跳台世界杯北京站：苏翊鸣无缘单板滑雪大跳台男子组领奖台",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743579F107DT20261206085032.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "沈海高速福鼎段事故隧道已恢复左侧车道单道通行",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/9e8ccfa6-6945-48f6-9f6f-fc641cfc9d71_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "江西九江：赛城湖冬捕结束 生态有机鱼集中上市",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/90e9d8bc-273a-47f3-8e19-fc4d6b75835f_zsite.jpeg",
+        "subtitle": "  "
       }
     },
     {
@@ -71,6 +111,14 @@
       "slide": {
         "title": "贵州从江：乡村斗牛引客来",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/5d75aa55-f1e9-41e3-860d-d428dfeaf76f_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "西藏那曲：藏羚羊驰骋羌塘草原",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/7ed847fd-f984-4c29-812d-f6cdfff9fc15_zsite.jpg",
         "subtitle": "  "
       }
     },
@@ -279,54 +327,6 @@
       "slide": {
         "title": "北京短池游泳世锦赛：张雨霏、余依婷晋级女子100米蝶泳决赛",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743214F107DT20261205113213.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：李冰洁摘女子1500米自由泳铜牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743208F107DT20261205111251.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：徐嘉余获男子50米仰泳铜牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743207F107DT20261205110723.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "大跳台世界杯北京站：三名中国选手晋级单板滑雪大跳台男子组决赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743196F107DT20261205103348.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：日本队战胜澳大利亚队",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/48795183-39d2-4fd3-8644-c91b5c851656_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "天津泰达航母主题公园获评国家5A级旅游景区",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/2eedeff5-3312-4f8e-9228-f6cba7b6c787_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "安徽合肥：红杉林丹红似霞 民众邂逅冬日浪漫",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261204/160ec3f9-d71d-4621-b71e-0ee98190b805_zsite.jpeg",
         "subtitle": "  "
       }
     }
