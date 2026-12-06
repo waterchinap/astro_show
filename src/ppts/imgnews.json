@@ -13,6 +13,30 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "北京迎来降雪天气",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743687F107DT20261206144706.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "冬日限定浪漫！雪落天坛意境超绝",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743673F107DT20261206141736.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "话剧《海瑞》海口复排上演 演绎“海青天”清廉一生",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/216df928-5a98-4375-9f76-ad3b731aecd2_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "短道速滑世巡赛北京站：男子1500米加拿大选手威廉·丹吉努夺金",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743643F107DT20261206122444.jpg",
         "subtitle": "  "
@@ -303,30 +327,6 @@
       "slide": {
         "title": "沈海高速福鼎段隧道着火事故致26人死亡",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-05/U855P4T8D10743387F107DT20261205190613.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "沈海高速吉坑隧道起火事故现场：滞留车辆有序驶离",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/d5ab7d41-7d9e-415f-8964-ae39a37516bb_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "安徽绩溪：两岸各界纪念刘铭传诞辰190周年",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/b535d9e7-eca9-4fef-8705-8ecef06945da_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "从“跳起来”到“干起来” 机器人马鞍山比拼实景作业能力",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261205/5658b888-5b29-461e-832e-f8286ffd64bd_zsite.JPG",
         "subtitle": "  "
       }
     }
