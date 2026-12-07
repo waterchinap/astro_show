@@ -13,6 +13,126 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "云南昆明：大雪时节邂逅斑斓美景",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/791cfdcc-3997-4e44-88da-9db8ea6e069c_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "大雪时节三亚暖意融融 中外游客尽享椰风海韵",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/6f53cec6-a1e5-4b9f-9d5d-5afb7ff1de64_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "西藏拉萨上演传统藏戏经典剧目",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/90d4cae3-1109-4311-98a0-79ca2b8c84af_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "河南郑州：大雪节气迎雨雪天气",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/92ed2a15-626d-47ff-8dff-606e11c2dfa7_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "大雪节气 福州最高气温突破30℃",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/25db52a7-0eff-460c-a704-05f343448430_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "福州大雪遇高温 31.7℃破12月纪录",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/d64fb3da-30ef-4270-8299-a020f5e0e35a_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "大雪节气 昆明街头银杏鎏金",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/e6ea7b5e-9253-416d-801e-b09aa4da1716_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "长春大雪节气迎降雪",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/374bcc9d-ef37-4f00-a9d1-2bd8dd1bb8f0_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744464F107DT20261207203455.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国海军多款直升机进行飞行展示",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744453F107DT20261207200606.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "波兰总理图斯克抵达北京开始访华",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744448F107DT20261207195538.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 歼-16进行飞行展示",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744441F107DT20261207194008.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国航展首次开辟高栏港海上装备展示区 湖北舰吸引民众参观",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/907ad56c-3872-4c68-9a7e-bead1d69daa3_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国陆军直升机编队进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/0492fd6f-d960-4a51-aee4-051e8ce248c6_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "江西萍乡芦溪县发生爆燃事故 造成1人重伤1人轻伤",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/c7a80aa8-133c-4e93-85e1-3ad0c6fd9d2b_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "第十六届中国航展开幕 中国陆军多款直升机进行飞行展示",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744400F107DT20261207182834.jpg",
         "subtitle": "  "
@@ -207,126 +327,6 @@
       "slide": {
         "title": "“大雪”节气北京市民悦享大雪",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744182F107DT20261207140240.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西阳朔：金龙彩凤共舞 灯火同辉再现千年渔火盛景",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744156F107DT20261207135102.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "金山岭长城雪后如画",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744154F107DT20261207134157.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "华人厨师纽约地铁遇袭身亡 公众集会要求正义",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10744105F107DT20261207113642.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第八届海南岛国际电影节在三亚开幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/70934929-91b6-4c54-b1a0-1996abcc43c0_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际足联主席因凡蒂诺现身苏州 为2026中国足协杯冠军颁奖",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/30a575b1-b97d-4b42-8be4-40f3dc5481c1_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：辽宁本钢队战胜广东东阳光队",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/840d968c-2698-4e96-b68b-3b1a7314d7a5_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：浙江浙商证券胜南京同曦宙光",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/c7255558-8d8e-4347-a854-208e30711e4d_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "尼泊尔移交首批经DNA确认身份的泥石流遇难者遗体",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/b2812c6a-798d-4318-a328-2f9332eee10b_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "河北遇降雪天气",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/31227f92-fd53-47b7-b08e-70772e410bf4_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "贵州侗寨欢度鼓藏节",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/e156b2e7-5585-43e1-a850-b03721c642a0_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "宁夏银川：方寸工作台缝出家门口的幸福光景",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/9a66a287-aece-4089-8164-68f831d1108b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "雪后石家庄",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/a28d6f02-b4e6-4c60-83af-6d1fef1c8139_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西阳朔渔火节上演“东方橄榄球” 中外队员抢花炮乡土味十足",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/14b7fe50-b264-4a32-b449-b41a34210866_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026中国足协杯决赛：上海海港队夺冠",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/2803ace7-0947-457a-ab26-61059d32f095_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "WCBA常规赛：山西竹叶青酒胜广东奥普特迎九连胜",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/7329a36d-4db5-48e8-92fb-a2ca369e2670_zsite.jpg",
         "subtitle": "  "
       }
     }
