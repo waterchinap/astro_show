@@ -7,7 +7,55 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-06"
+        "subtitle": "2026-12-07"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743992F107DT20261207085744.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743991F107DT20261207084941.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京短池游泳世锦赛：唐钱婷获女子50米蛙泳金牌",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743990F107DT20261207084323.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "先睹为快！多款直升机装备霸气亮相湖北舰",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743972F107DT20261207080021.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京遇降雪天气 游客故宫乐享雪景",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743919F107DT20261206215724.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "探访乌审旗博物馆",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/546dd151-20a7-409e-a32f-d31f625b87cb_zsite.JPG",
+        "subtitle": "  "
       }
     },
     {
@@ -279,54 +327,6 @@
       "slide": {
         "title": "欢乐起鱼庆丰年 杭州西溪干塘活动尽显江南渔耕文化",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/e5fa9edc-137d-4e28-af96-19248864c4c9_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743616F107DT20261206103822.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：法国选手格鲁塞获男子100米蝶泳金牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743612F107DT20261206102928.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：法国选手马尔尚获男子400米混合泳金牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743610F107DT20261206102127.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：于子迪获女子400米混合泳银牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743598F107DT20261206094641.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：中国队战胜德国队晋级决赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743594F107DT20261206110507.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：张雨霏获女子100米蝶泳铜牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743593F107DT20261206093312.jpg",
         "subtitle": "  "
       }
     }
