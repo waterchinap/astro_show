@@ -13,6 +13,126 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "第十六届中国航展开幕 中国陆军多款直升机进行飞行展示",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744400F107DT20261207182834.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "两岸美食飘香“中国小吃之乡”——福建沙县",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/cd6f0744-bcdf-4100-98ed-12c0dba737ab_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国海军三型舰载机进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/35804cc6-9f5e-451a-b271-7cdc8aedda3a_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 俄罗斯联邦空天军“勇士”飞行表演队进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/15f1fd49-0952-4d42-95f6-6a2fa8596df7_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国海军直升机编队进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/bf179c41-2671-44ec-812f-5b9798e791c2_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国空军运油-20A、运-20B进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/b5a5f00e-b58b-41bb-ae5d-c46e9f289a7a_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国空军歼-16进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/a497079d-cb8f-4dcc-b59f-99f190141de8_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "贵阳天气晴好 民众享冬日暖阳",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/933c3080-727c-4be6-83a0-77d9badf031b_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国空军歼-11BS进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/01f10783-de83-4d5d-9346-55f6c11dd687_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "河北易县：雪落紫荆关 长城苍茫如画",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/95202267-e282-46dc-beb1-c596c7012826_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "哈尔滨冰雪大世界“雪人一家”落成迎客",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/24972054-0c71-4116-9347-15fe7c5fd8e8_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "歼-35A上演精彩飞行表演 尾喷马赫环超炫酷",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744284F107DT20261207154657.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国空军八一飞行表演队进行飞行表演",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744267F107DT20261207155554.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国空军歼-35A进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/d9fb793b-c050-4c16-ab37-ffc6df484a1c_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 中国空军歼-20A进行飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/6a629ae1-1874-4aeb-833f-f4b72a21317f_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "美国华侨华人青少年在纽约举行才艺大赛",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744260F107DT20261207153008.jpg",
         "subtitle": "  "
@@ -207,126 +327,6 @@
       "slide": {
         "title": "WCBA常规赛：山西竹叶青酒胜广东奥普特迎九连胜",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/7329a36d-4db5-48e8-92fb-a2ca369e2670_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "国际乒联混团世界杯：中国队战胜日本队夺冠",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744047F107DT20261207110507.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "世界跨径最大钢拱桥凤来大溪河特大桥主体工程完工",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/e4613055-c9d6-4ba3-b5c0-1c0af035532d_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "同框2026｜这趟旅途“城意”满满 我们一起走过",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1067P4T8D10744023F107DT20261207104214.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743992F107DT20261207085744.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743991F107DT20261207084941.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京短池游泳世锦赛：唐钱婷获女子50米蛙泳金牌",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743990F107DT20261207084323.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "先睹为快！多款直升机装备霸气亮相湖北舰",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U855P4T8D10743972F107DT20261207080021.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "北京遇降雪天气 游客故宫乐享雪景",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743919F107DT20261206215724.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "探访乌审旗博物馆",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/546dd151-20a7-409e-a32f-d31f625b87cb_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "银杏金黄装点杭州街巷 游人如织邂逅浪漫",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/2f306d80-5102-475f-83dc-784e9c522b2f_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "贵州威宁：冬日党参采收忙",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/24db9d0c-f180-45d5-aa9f-acbc368cab73_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "多国艺术家福建南平采风",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261206/60f9b99b-93a3-44c6-b1b1-25646ad2cc5e_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "京冀首条跨省域城市轨道交通线路进入通车倒计时",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743869F107DT20261206204113.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短道速滑世巡赛北京站：男子5000米接力中国队摘铜",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743867F107DT20261206203245.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "短道速滑世巡赛北京站：女子1500米中国选手张延摘银",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-06/U1066P4T8D10743866F107DT20261206202139.jpg",
         "subtitle": "  "
       }
     }
