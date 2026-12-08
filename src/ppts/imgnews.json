@@ -7,7 +7,55 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-07"
+        "subtitle": "2026-12-08"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "【诗画中国】天冷了，这些诗一读就暖和",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U855P4T8D10744635F107DT20261208092057.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：北京控股队战胜四川锦城队",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U855P4T8D10744609F107DT20261208075352.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "古代中国“达人秀”在中国国家博物馆“上演”",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744570F107DT20261207221832.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "山西五寨：雾凇扮靓管涔山 山顶现“树挂”美景",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/ea51e4ed-581a-402d-b556-47a4d77bf449_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "河北宽城：雪后的“水下长城”有多美？",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/f7b5df4e-5c71-456e-a51c-8cc446a9c263_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第二十二届内蒙古自治区冰雪那达慕启幕",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/35cd3bf7-2742-4b71-b110-102b2d8a7fc7_zsite.JPG",
+        "subtitle": "  "
       }
     },
     {
@@ -71,6 +119,14 @@
       "slide": {
         "title": "长春大雪节气迎降雪",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/374bcc9d-ef37-4f00-a9d1-2bd8dd1bb8f0_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展开幕 民众参观054A型导弹护卫舰黄山舰",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/0c796345-a247-4d7b-afb3-34acbc7662fd_zsite.jpg",
         "subtitle": "  "
       }
     },
@@ -271,62 +327,6 @@
       "slide": {
         "title": "京津冀多地强降雪 铁路部门除雪打冰保畅通",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/9d7b93c6-b649-48ad-a2ea-399bd31a91fd_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "探访内蒙古鄂尔多斯阳早寒春三边牧场陈列馆",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/fbbba0ea-fa44-4801-9096-ab773b2ab71e_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第七届哈尔滨采冰节启幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/e6519acb-1042-4de2-9c98-ea85809e8e81_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展开幕 055型导弹驱逐舰珠海舰首次向公众开放",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/2ff6c24b-c2fa-42d1-83dd-50864c429fe7_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "沈阳迎强降雪",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/d9e40462-d1ff-47d2-a0ca-a9f51c82dea5_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "沈阳故宫红墙白雪美如画",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/903b677e-092d-4b9e-93cf-5d4ca67e0e66_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "雄安迎来今冬首场降雪",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/8ed60f31-8e2f-40d6-b410-cf7d713537f9_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "“大雪”节气北京市民悦享大雪",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744182F107DT20261207140240.jpg",
         "subtitle": "  "
       }
     }
