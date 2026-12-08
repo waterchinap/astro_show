@@ -13,6 +13,62 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "尼泊尔迎传统节日 民众燃灯撒谷缅怀逝去亲人",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-08/U1129P4T8D10744702F107DT20261208112436.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "山西万荣：黄河湿地灰鹤翔集 冬日滩涂生机盎然",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/179a48cd-4d96-4700-a7a9-234c3e8cbc3f_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "大雪节气 广西南宁上演“冬日反差”",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/1fef4cb1-b1df-464d-ab8a-92da16681b11_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "传承和平心声 南京航空航天大学话剧《生命》上演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/f632244e-160c-46c1-9544-f8e66bb03cad_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "美国：NASA发布南希·格蕾丝·罗曼太空望远镜传回的首批图像",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-08/U1067P4T8D10744647F107DT20261208093626.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西桂林乌桕染红漓江岸",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-08/U1129P4T8D10744645F107DT20261208095415.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：山西汾酒胜北京首钢",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/c2b55eb6-7c0c-47f2-8ffb-43afe3a01b09_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "【诗画中国】天冷了，这些诗一读就暖和",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U855P4T8D10744635F107DT20261208092057.jpg",
         "subtitle": "  "
@@ -271,62 +327,6 @@
       "slide": {
         "title": "哈尔滨冰雪大世界“雪人一家”落成迎客",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/24972054-0c71-4116-9347-15fe7c5fd8e8_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "歼-35A上演精彩飞行表演 尾喷马赫环超炫酷",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744284F107DT20261207154657.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展开幕 中国空军八一飞行表演队进行飞行表演",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744267F107DT20261207155554.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展开幕 中国空军歼-35A进行飞行表演",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/d9fb793b-c050-4c16-ab37-ffc6df484a1c_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展开幕 中国空军歼-20A进行飞行表演",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/6a629ae1-1874-4aeb-833f-f4b72a21317f_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "美国华侨华人青少年在纽约举行才艺大赛",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-07/U1129P4T8D10744260F107DT20261207153008.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十五届环海南岛国际大帆船赛三亚扬帆开赛",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/19dfc558-2f16-4396-83cf-a442c3e45a4e_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "京津冀多地强降雪 铁路部门除雪打冰保畅通",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/9d7b93c6-b649-48ad-a2ea-399bd31a91fd_zsite.jpeg",
         "subtitle": "  "
       }
     }
