@@ -13,6 +13,14 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "日本广岛市发生疑似枪击事件 致两人死亡",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1129P4T8D10745408F107DT20261209114223.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "同框2026｜从展台到街头，机器人又解锁了哪些新技能？",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1129P4T8D10745285F107DT20261209093058.jpg",
         "subtitle": "  "
@@ -319,14 +327,6 @@
       "slide": {
         "title": "山西万荣：黄河湿地灰鹤翔集 冬日滩涂生机盎然",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/179a48cd-4d96-4700-a7a9-234c3e8cbc3f_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "大雪节气 广西南宁上演“冬日反差”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/1fef4cb1-b1df-464d-ab8a-92da16681b11_zsite.jpeg",
         "subtitle": "  "
       }
     }
