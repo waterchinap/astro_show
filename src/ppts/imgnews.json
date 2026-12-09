@@ -7,7 +7,119 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-08"
+        "subtitle": "2026-12-09"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "同框2026｜从展台到街头，机器人又解锁了哪些新技能？",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1129P4T8D10745285F107DT20261209093058.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "同框2026｜镜头定格下那些跨越山海的相遇",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1129P4T8D10745279F107DT20261209092136.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "“至美·共行——中央美术学院教师作品展”在莫斯科开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1000P4T8D10745267F107DT20261209090540.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "华盛顿举办2026年度“冬日国际”大使馆展会",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-09/U855P4T8D10745249F107DT20261209075621.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "四川美术学院赴俄交流系列展在莫斯科开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-09/U855P4T8D10745246F107DT20261209074756.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "两岸青年走进“中国小吃之乡”——福建沙县：掌勺以味会友",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/eabdfd1a-e65e-488e-bb8c-5262acc0d91c_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展首个专业观众日人气旺",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/51f5a3e0-2750-4be7-8b27-f0a0e2c62d3c_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "浙江义乌：仿真花迎来出口旺季",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/1e7af856-a627-4e40-a2ca-8cc4b58db398_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "千灯璀璨耀山城 市民沉浸式体验光影艺术",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/10c8467f-0fe3-4a9a-9bd5-91e9741d41bc_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "迎销售旺季 浙江嵊州小笼包工厂生产忙",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/6bcd4495-6d6c-4f95-b46c-ebdbb5833168_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "高校青年走进成都产业一线影像成果开展",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/aece508f-9b68-47cf-9346-c42df8c5bf9d_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国空军八一飞行表演队亮相第十六届中国航展首个专业观众日",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/7224a0f7-5cf1-4f40-b620-28aa9a4b4de2_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国侨商投资（广西）大会在南宁开幕",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/f5aa53d1-b03f-4762-9f00-a7bbf21f3331_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国文学艺术界联合会第十二次全国代表大会、中国作家协会第十一次全国代表大会在北京开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U1066P4T8D10745159F107DT20261208214514.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -215,118 +327,6 @@
       "slide": {
         "title": "大雪节气 广西南宁上演“冬日反差”",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/1fef4cb1-b1df-464d-ab8a-92da16681b11_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "传承和平心声 南京航空航天大学话剧《生命》上演",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/f632244e-160c-46c1-9544-f8e66bb03cad_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "美国：NASA发布南希·格蕾丝·罗曼太空望远镜传回的首批图像",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-08/U1067P4T8D10744647F107DT20261208093626.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西桂林乌桕染红漓江岸",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-08/U1129P4T8D10744645F107DT20261208095415.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：山西汾酒胜北京首钢",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/c2b55eb6-7c0c-47f2-8ffb-43afe3a01b09_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【诗画中国】天冷了，这些诗一读就暖和",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U855P4T8D10744635F107DT20261208092057.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：北京控股队战胜四川锦城队",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U855P4T8D10744609F107DT20261208075352.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "古代中国“达人秀”在中国国家博物馆“上演”",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-07/U1066P4T8D10744570F107DT20261207221832.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "山西五寨：雾凇扮靓管涔山 山顶现“树挂”美景",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/ea51e4ed-581a-402d-b556-47a4d77bf449_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "河北宽城：雪后的“水下长城”有多美？",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/f7b5df4e-5c71-456e-a51c-8cc446a9c263_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第二十二届内蒙古自治区冰雪那达慕启幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/35cd3bf7-2742-4b71-b110-102b2d8a7fc7_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "云南昆明：大雪时节邂逅斑斓美景",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/791cfdcc-3997-4e44-88da-9db8ea6e069c_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "大雪时节三亚暖意融融 中外游客尽享椰风海韵",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/6f53cec6-a1e5-4b9f-9d5d-5afb7ff1de64_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "西藏拉萨上演传统藏戏经典剧目",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/90d4cae3-1109-4311-98a0-79ca2b8c84af_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "河南郑州：大雪节气迎雨雪天气",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261207/92ed2a15-626d-47ff-8dff-606e11c2dfa7_zsite.jpeg",
         "subtitle": "  "
       }
     }
