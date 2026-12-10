@@ -13,6 +13,14 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "四川万源八台山迎2026年冬天第一场雪 巴山之巅绘就冰雪云海画卷",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/dfc8864b-a972-4291-a350-96ea24cc3a84_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "“中餐”申遗成功庆祝活动亮相联合国教科文组织总部",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-10/U992P4T8D10746066F107DT20261210120229.jpg",
         "subtitle": "  "
@@ -319,14 +327,6 @@
       "slide": {
         "title": "【这个城市有点潮】广东珠海：乘风好去，长空万里，直下看山海",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1132P4T8D10745443F107DT20261209133722.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "日本广岛市发生疑似枪击事件 致两人死亡",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1129P4T8D10745408F107DT20261209114223.jpg",
         "subtitle": "  "
       }
     }
