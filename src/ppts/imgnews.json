@@ -13,6 +13,30 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "国际智库专家走进河套深港科技创新合作区",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/c67d5f34-bcd2-408c-9dfc-0132a4094139_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "锡林郭勒冬季雪原限定：牧民们开展“马背”选拔赛",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/0057bb90-5968-45e2-b587-d2cedad27671_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "昆明大观公园：人鸥共舞成大观",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/4ecc20f2-9428-45e5-919e-ec8e741b3c84_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "四川万源八台山迎2026年冬天第一场雪 巴山之巅绘就冰雪云海画卷",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/dfc8864b-a972-4291-a350-96ea24cc3a84_zsite.jpg",
         "subtitle": "  "
@@ -61,7 +85,7 @@
     {
       "template": "ImgTitle",
       "slide": {
-        "title": "同框2026｜我们与山河，走过四季",
+        "title": "【中新画报】2026，我们与山河，走过四季",
         "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-10/U992P4T8D10745985F107DT20261210104624.jpg",
         "subtitle": "  "
       }
@@ -77,8 +101,8 @@
     {
       "template": "ImgTitle",
       "slide": {
-        "title": "同框2026｜当世界落进他们的关键帧",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-10/U574P4T8D10745976F107DT20261210101603.jpg",
+        "title": "【中新画报】2026，当世界落进他们的关键帧",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-10/U574P4T8D10745976F107DT20261210101603.jpg",
         "subtitle": "  "
       }
     },
@@ -303,30 +327,6 @@
       "slide": {
         "title": "吉林市今冬首现“五星级”雾凇",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1129P4T8D10745472F107DT20261209150403.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "《祥羊报春》《三阳穗福》贺年专用邮票发行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/a2b26588-e809-4aef-bbe2-0b110d73f675_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "贵州省花灯剧院建院70周年音乐会上演",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/67d567c7-cb19-43f7-bbd6-70f0bdc6eb1a_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【这个城市有点潮】广东珠海：乘风好去，长空万里，直下看山海",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-09/U1132P4T8D10745443F107DT20261209133722.jpg",
         "subtitle": "  "
       }
     }
