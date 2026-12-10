@@ -7,7 +7,55 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-09"
+        "subtitle": "2026-12-10"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "美联储加息25个基点 沃什称前瞻性通胀指标呈积极变化",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-10/U893P4T8D10745923F107DT20261210092245.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "我国成功发射遥感五十六号22-27星",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-10/U893P4T8D10745900F107DT20261210081822.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国航展第二个专业观众日 运-20B、运油-20A、歼-35A开展飞行表演",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/553f3f84-1716-422e-9a50-f647ef46f017_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展 航天主题馆人气旺",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-09/U1066P4T8D10745820F107DT20261209222503.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "昆明非遗“喵星人”闯出一片大市场",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/bce9fb09-c59b-426a-8227-f908f1bd43f3_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "羽毛球世巡赛总决赛混双小组赛：中国“凤凰”组合胜泰国组合",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/3a804f0b-16e1-4cc9-b84e-a03ed4c677bd_zsite.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -31,6 +79,22 @@
       "slide": {
         "title": "中柬“金龙—2026”联合演习落下帷幕",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-09/U1066P4T8D10745810F107DT20261209212453.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国航展：国家航天局受关注 月球正面、背面月壤样本同框展出",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/86660503-210f-487f-8438-7bee95888933_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "羽毛球世巡赛总决赛女单小组赛：中国选手陈雨菲胜印度选手普萨拉·辛杜",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/0b9a9780-82fe-4126-b913-c511d7f36478_zsite.jpg",
         "subtitle": "  "
       }
     },
@@ -263,70 +327,6 @@
       "slide": {
         "title": "浙江义乌：仿真花迎来出口旺季",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/1e7af856-a627-4e40-a2ca-8cc4b58db398_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "千灯璀璨耀山城 市民沉浸式体验光影艺术",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/10c8467f-0fe3-4a9a-9bd5-91e9741d41bc_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "迎销售旺季 浙江嵊州小笼包工厂生产忙",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/6bcd4495-6d6c-4f95-b46c-ebdbb5833168_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "高校青年走进成都产业一线影像成果开展",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/aece508f-9b68-47cf-9346-c42df8c5bf9d_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国空军八一飞行表演队亮相第十六届中国航展首个专业观众日",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/7224a0f7-5cf1-4f40-b620-28aa9a4b4de2_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国侨商投资（广西）大会在南宁开幕",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261208/f5aa53d1-b03f-4762-9f00-a7bbf21f3331_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国文学艺术界联合会第十二次全国代表大会、中国作家协会第十一次全国代表大会在北京开幕",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U1066P4T8D10745159F107DT20261208214514.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "习近平出席中国文联第十二次全国代表大会、中国作协第十一次全国代表大会开幕式并发表重要讲话",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U1066P4T8D10745149F107DT20261208212544.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "习近平会见波兰总理图斯克",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-08/U1066P4T8D10745138F107DT20261208211813.jpg",
         "subtitle": "  "
       }
     }
