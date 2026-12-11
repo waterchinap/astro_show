@@ -7,7 +7,143 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-10"
+        "subtitle": "2026-12-11"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "【中新画报】从仰望到并肩，三十年航迹熠熠如星",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-11/U1000P4T8D10746666F107DT20261211092624.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "WTT香港总决赛：孙颖莎战胜陈幸同 晋级女单八强",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-11/U893P4T8D10746628F107DT20261211075050.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：北京首钢队战胜长白山恩都里队",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-11/U893P4T8D10746626F107DT20261211074548.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "探访哈萨克斯坦欧亚国立大学鲁班工坊",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/b25596b0-73c6-4006-8942-76034c2f7f5d_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西侗乡高寒山区披银装 玉树琼枝醉游人",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/2e1102f4-0dec-49f9-b5f7-adfd88291eb8_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "世界花样滑冰大奖赛总决赛在重庆开赛",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/e15a7d79-4dcb-4326-8aa9-b02b54aff648_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西资源隘门界迎来今冬首场雾凇 冰雪仙境引客来",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/95d44b9f-17a1-43bd-88b5-dee50affd50c_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展最后一个专业观众日：中国空军歼-20A亮相",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/119ab441-b972-4791-a002-73b924ad6742_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展最后一个专业观众日：中国空军歼-35A亮相",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/60655564-5cf8-4bd2-a8f4-ad9571673364_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第十六届中国航展最后一个专业观众日：运油-20A、运-20B、歼-11BS亮相",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/810906af-e635-48ed-b506-72b1cdb58dc4_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广东珠海：俄罗斯联邦空天军“勇士”飞行表演队蓝天炫技",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/4d334e36-192f-49c1-afa2-8bac0abf2498_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "四川攀枝花美丽异木棉盛放引游人",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/84036900-287b-4317-b4e5-f5118a0dfd0a_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西岁末大车展开幕 近70个品牌、近800款车型亮相",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/1d79031a-d0ae-44d4-81a7-f1b6fedb76fa_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "羽毛球世巡赛总决赛男双小组赛：中国“梁王”组合负于印尼组合",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/bfd77f31-d953-48aa-acbf-293f23625d1d_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "境外媒体广西融安探访“黄金果”百亿成长路",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/6197c45b-f682-4ab5-8942-6d2a24a14b08_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "内蒙古高校30名师生赴民族文化宫、蒙藏学校旧址开展研学",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/d7446324-b8ed-4f6c-ba4c-01fc56701792_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中国航展：中国空军八一飞行表演队蓝天作画",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/b872e1ab-f676-4873-8aac-47de228afee5_zsite.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -191,142 +327,6 @@
       "slide": {
         "title": "旧照藏温情 美国夫妇的青海湟源情缘",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/4d876d48-55c4-41e7-9fe8-a8d69427ad58_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【中新画报】2026，当世界落进他们的关键帧",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-10/U574P4T8D10745976F107DT20261210101603.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "美联储加息25个基点 沃什称前瞻性通胀指标呈积极变化",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-10/U893P4T8D10745923F107DT20261210092245.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "我国成功发射遥感五十六号22-27星",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-10/U893P4T8D10745900F107DT20261210081822.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国航展第二个专业观众日 运-20B、运油-20A、歼-35A开展飞行表演",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/553f3f84-1716-422e-9a50-f647ef46f017_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展 航天主题馆人气旺",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-09/U1066P4T8D10745820F107DT20261209222503.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "【图片故事】昆明非遗“喵星人”闯出一片大市场",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-09/U992P4T8D10745662F107DT20261210100824.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "羽毛球世巡赛总决赛混双小组赛：中国“凤凰”组合胜泰国组合",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/3a804f0b-16e1-4cc9-b84e-a03ed4c677bd_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "川陕交界处龙头山冬韵浓 游人邂逅“云端雪景”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/d707a84d-635b-4cd9-838d-9fe30326fb17_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "哈尔滨太阳岛“雪人先生”大部分完成 即将迎客",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/8a6b3b35-ee98-44ff-b741-7a48344de88b_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中柬“金龙—2026”联合演习落下帷幕",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-09/U1066P4T8D10745810F107DT20261209212453.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国航展：国家航天局受关注 月球正面、背面月壤样本同框展出",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/86660503-210f-487f-8438-7bee95888933_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "羽毛球世巡赛总决赛女单小组赛：中国选手陈雨菲胜印度选手普萨拉·辛杜",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/0b9a9780-82fe-4126-b913-c511d7f36478_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026空中舞蹈冠军赛在天津举行 舞者空中竞逐展风采",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/ec3beefe-674e-4182-a89b-ffe85327951c_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展：中国兵器馆人气旺",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-09/U1066P4T8D10745746F107DT20261209202409.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026世界羽联世界巡回赛总决赛在浙江杭州开赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-09/U1066P4T8D10745639F107DT20261209180547.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026年中国杯国际式摔跤团体赛在江西南昌开赛",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/cab8290a-af5a-498b-b5d0-fdd0786795e2_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "厦金大桥（厦门段）举办“交筑·超级工程”公众开放日活动",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261209/dc9c3b09-3310-48dc-9dc8-4c2d988d396c_zsite.jpeg",
         "subtitle": "  "
       }
     }
