@@ -7,7 +7,95 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-11"
+        "subtitle": "2026-12-12"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "WTT香港总决赛：王楚钦晋级男单八强",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/8522e6a1-5e9e-4e00-a30f-9849935aa9d1_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：南京同曦宙光队不敌山西汾酒队",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/2e709199-bfe2-4e89-baee-ede2c4c7b9b6_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "2026年中国杯国际式摔跤团体赛：江苏队获女子自由跤冠军",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/f227e4d7-a9e1-4393-be68-5aba6c447eab_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "西藏札达文旅走进成都 街头上演“最炫民族风”",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/e8c89097-77a1-41e9-8f6a-13db0ed7c047_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "昆明一小学在银杏道旁上起实景美育课",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/285f1186-2628-4fb1-b93e-a586f29760de_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "“当年万里觅封侯——关中地区西汉列侯墓考古成果展”正式开放",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/31e59fd7-99aa-4509-b228-05e229f117a9_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "新疆阿勒泰：冬日雪道风景如画",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/13763d8f-bc39-4ee4-98c6-f6e673159488_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "第七届广东省森林文化周活动在广东惠州举办",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/573c84da-e24d-4995-9628-4d2748d658bf_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广西华侨博物馆建成开馆",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/ef1b165a-b567-4d85-a69f-d13962d86e71_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "中外青年在四川外国语大学感受中国传统文化魅力",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/ad644fa9-78b9-4965-9d16-8b427704137c_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "2026超硬材料产业对接合作大会在河南柘城举办",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/f84f01ea-6aed-44b9-95f0-6ef7abe58d7a_zsite.JPG",
+        "subtitle": "  "
       }
     },
     {
@@ -239,94 +327,6 @@
       "slide": {
         "title": "【中新画报】从仰望到并肩，三十年航迹熠熠如星",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-11/U1000P4T8D10746666F107DT20261211092624.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "WTT香港总决赛：孙颖莎战胜陈幸同 晋级女单八强",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-11/U893P4T8D10746628F107DT20261211075050.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：北京首钢队战胜长白山恩都里队",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-11/U893P4T8D10746626F107DT20261211074548.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "探访哈萨克斯坦欧亚国立大学鲁班工坊",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/b25596b0-73c6-4006-8942-76034c2f7f5d_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西侗乡高寒山区披银装 玉树琼枝醉游人",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/2e1102f4-0dec-49f9-b5f7-adfd88291eb8_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "世界花样滑冰大奖赛总决赛在重庆开赛",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/e15a7d79-4dcb-4326-8aa9-b02b54aff648_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广西资源隘门界迎来今冬首场雾凇 冰雪仙境引客来",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/95d44b9f-17a1-43bd-88b5-dee50affd50c_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展最后一个专业观众日：中国空军歼-20A亮相",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/119ab441-b972-4791-a002-73b924ad6742_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展最后一个专业观众日：中国空军歼-35A亮相",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/60655564-5cf8-4bd2-a8f4-ad9571673364_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展最后一个专业观众日：运油-20A、运-20B、歼-11BS亮相",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/810906af-e635-48ed-b506-72b1cdb58dc4_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "广东珠海：俄罗斯联邦空天军“勇士”飞行表演队蓝天炫技",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/4d334e36-192f-49c1-afa2-8bac0abf2498_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "四川攀枝花美丽异木棉盛放引游人",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261210/84036900-287b-4317-b4e5-f5118a0dfd0a_zsite.JPG",
         "subtitle": "  "
       }
     }
