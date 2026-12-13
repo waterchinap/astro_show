@@ -7,7 +7,23 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-12"
+        "subtitle": "2026-12-13"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "美国网红“甲亢哥”走进贵州体验桥旅融合项目",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/36a987ad-c439-45cb-9ff1-d54caae90997_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "南京大屠杀死难者国家公祭仪式将举行",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/b07b3cf5-3989-4cfd-9f06-5b6ad61bc476_zsite.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -311,22 +327,6 @@
       "slide": {
         "title": "青海今年累计助力近4.6万残疾人就业",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/11615fcd-90fc-4fa1-a105-cc5d03ed5171_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "王沪宁出席纪念西安事变90周年座谈会并讲话",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-11/U1066P4T8D10747117F107DT20261211193119.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "雾凇云海齐现张家界天子山",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261211/50cab129-0f66-4452-b747-107426b5bb4c_zsite.jpg",
         "subtitle": "  "
       }
     }
