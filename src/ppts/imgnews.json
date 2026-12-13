@@ -13,6 +13,46 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "甘肃开启大众冰雪季",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/ddabc1ee-aa49-4638-a84d-1aeba9aef8b6_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "广州西关女子合唱团建团十周年音乐会在穗举行",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/66ec4a04-3346-4426-a11a-520e0ac5dbba_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "迈阿密掠影",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-13/U1067P4T8D10747782F107DT20261213132210.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：北京首钢队战胜天津先行者队",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747781F107DT20261213130948.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "南京大屠杀死难者国家公祭仪式在南京举行",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/a2f21b93-47a0-427a-8368-0562e661c63a_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/30d6c65b-9765-4bd7-ab47-7e50c09ed5c2_zsite.jpg",
         "subtitle": "  "
@@ -77,8 +117,24 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "WTT香港总决赛：王楚钦/孙颖莎夺得混双冠军",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/3291fe66-2f25-4ef2-91fc-1ab7304a80ff_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "“河北五超”总决赛开赛",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/a24db9b4-16f2-410a-8a14-723fc850f5c1_zsite.jpeg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "世界花滑大奖赛总决赛表演滑 尽显冰上之美",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/89acdedf-81ac-48fb-8f8f-fb70ae1d3e58_zsite.JPG",
         "subtitle": "  "
       }
     },
@@ -271,62 +327,6 @@
       "slide": {
         "title": "国家公祭日将至 南京明城墙下布置鲜花寄哀思",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/c3886002-25ef-48bc-bbeb-d9b908687bad_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "濮存昕领衔《建筑大师》首演二十周年纪念版登陆天津大剧院",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/8666204e-379d-423f-99c8-3beadd9e1beb_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "庆祝“中餐”申遗成功 阿斯塔纳举办中华美食品鉴活动",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-12/U992P4T8D10747369F107DT20261212130426.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026年侗年村晚·村歌盛典暨贵州村歌冬季展示活动举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/52185843-367d-4381-a583-7ce839b6cc27_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "世界花样滑冰大奖赛总决赛：美国选手马里宁实现男单四连冠",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/8c88dcc6-f51c-49ca-a86b-f9f9e139e529_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "海南锦绣世界文化周开幕 上演非遗主题服饰大秀",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/cf1d6bcd-31bd-4f87-8370-5c38716555bd_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "WTT香港总决赛：王楚钦晋级男单八强",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/8522e6a1-5e9e-4e00-a30f-9849935aa9d1_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：南京同曦宙光队不敌山西汾酒队",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/2e709199-bfe2-4e89-baee-ede2c4c7b9b6_zsite.jpg",
         "subtitle": "  "
       }
     }
