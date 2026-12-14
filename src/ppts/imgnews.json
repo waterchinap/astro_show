@@ -13,6 +13,14 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "竞速与休闲同行 广西南宁解锁千人骑行运动盛宴",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261214/6d8d8eeb-fed4-4bff-b035-35a7070065f6_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "巴西“中华文化大乐园”结营 242名华裔青少年展成果",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-14/U1000P4T8D10748286F107DT20261214141752.jpg",
         "subtitle": "  "
@@ -319,14 +327,6 @@
       "slide": {
         "title": "迈阿密掠影",
         "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-13/U1067P4T8D10747782F107DT20261213132210.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：北京首钢队战胜天津先行者队",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747781F107DT20261213130948.jpg",
         "subtitle": "  "
       }
     }
