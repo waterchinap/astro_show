@@ -7,7 +7,55 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-13"
+        "subtitle": "2026-12-14"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "旅德侨界与德国友人共同缅怀约翰·拉贝",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U1066P4T8D10748059F107DT20261214065835.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "WTT香港总决赛：巴西选手雨果·卡尔德拉诺夺男单冠军",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U1066P4T8D10748056F107DT20261214064950.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "WTT香港总决赛：孙颖莎4比3战胜王艺迪 夺女单冠军",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U1066P4T8D10748051F107DT20261214063959.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-14/U574P4T8D10748042F107DT20261214034609.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U574P4T8D10748041F107DT20261214034035.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "美国迈阿密：华侨华人欢迎习近平主席到访",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U574P4T8D10748040F107DT20261214032747.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -279,54 +327,6 @@
       "slide": {
         "title": "“河北五超”总决赛开赛",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/a24db9b4-16f2-410a-8a14-723fc850f5c1_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "世界花滑大奖赛总决赛表演滑 尽显冰上之美",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/89acdedf-81ac-48fb-8f8f-fb70ae1d3e58_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "南京大屠杀死难者国家公祭日：升国旗、下半旗仪式举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/8cef73c9-0516-4a23-8201-1e35b914bd73_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "美国纽约、华盛顿民众悼念声援梁杰财",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747703F107DT20261213103537.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "美国网红“甲亢哥”走进贵州体验桥旅融合项目",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/36a987ad-c439-45cb-9ff1-d54caae90997_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "南京大屠杀死难者国家公祭仪式将举行",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/b07b3cf5-3989-4cfd-9f06-5b6ad61bc476_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "黑龙江伊春：游客冰天雪地中畅享冰雪乐趣",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261212/6ae2518c-8321-4839-a175-404479ffb48b_zsite.jpg",
         "subtitle": "  "
       }
     }
