@@ -13,6 +13,38 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "双子座流星雨划破天际 闪耀夜空",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748876F107DT20261215115309.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "巴西圣保罗一商业区发生火灾 现场浓烟滚滚",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748848F107DT20261215111054.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平会见法国总统马克龙",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U1066P4T8D10748770F107DT20261215095832.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平会见英国首相伯纳姆",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U1066P4T8D10748767F107DT20261215095350.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "会宁5.8级地震救援现场：道路艰难 逆行而上",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U855P4T8D10748723F107DT20261215082013.jpg",
         "subtitle": "  "
@@ -295,38 +327,6 @@
       "slide": {
         "title": "贺兰山岩画“走进”银川公交站",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/1eef798f-d8af-4f78-8071-6bb46152ef5c_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "燕山脚下遇知音 中俄青年进行文化交流活动",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/3125ea80-48e1-49c5-b835-0be42f9ab2e0_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "探馆旅交会：八方非遗荟萃 古韵焕发新彩",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/726e8dcf-e044-4cf5-83b2-c285560f91c3_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "黄河兰州段渐成国际候鸟“休闲乐园”",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/0907c065-e2f1-4dcf-8017-75b364062a3b_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "以镜为眼观山野 58幅摄影作品定格荒野万象",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/36dc1f11-e5d1-4597-92e4-712c5ae64ace_zsite.jpg",
         "subtitle": "  "
       }
     }
