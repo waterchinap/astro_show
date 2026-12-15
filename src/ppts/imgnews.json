@@ -7,7 +7,63 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-14"
+        "subtitle": "2026-12-15"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "会宁5.8级地震救援现场：道路艰难 逆行而上",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U855P4T8D10748723F107DT20261215082013.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-15/U574P4T8D10748692F107DT20261215022212.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "二十国集团领导人第二十一次峰会在迈阿密开幕",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U992P4T8D10748677F107DT20261214231043.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "G20迈阿密峰会国际媒体中心：媒体记者开展工作",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U992P4T8D10748675F107DT20261214230624.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：辽宁本钢队战胜天津先行者队",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261214/6b29dec9-35fb-4843-a868-ca9d0e5fe286_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "G20迈阿密峰会国际媒体中心：媒体记者准备开展报道工作",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U574P4T8D10748669F107DT20261214222433.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "CBA常规赛：江苏肯帝亚队不敌浙江稠州金租队",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261214/dad2018a-a31e-4165-bd4e-c98195ff100f_zsite.jpg",
+        "subtitle": "  "
       }
     },
     {
@@ -271,62 +327,6 @@
       "slide": {
         "title": "以镜为眼观山野 58幅摄影作品定格荒野万象",
         "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/36dc1f11-e5d1-4597-92e4-712c5ae64ace_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "西藏那曲雪景如画",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747970F107DT20261213203021.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展闭幕 市民欢送海军舰艇编队离港",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/bf0336d3-61f4-4956-88a1-38b58d51aad4_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "第十六届中国航展: 中国空军八一飞行表演队拉出白烟缅怀英烈告慰先辈",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747941F107DT20261213195812.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "中国人民抗日战争纪念馆举行南京大屠杀死难者国家公祭日同步悼念活动",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747939F107DT20261213195024.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "香港律师代表参观安徽创新馆 探讨法律赋能科创产业发展",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/a7816635-5366-4835-8012-a36f5dc09032_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "WTT香港总决赛：不敌巴西选手雨果 王楚钦无缘男单决赛",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747903F107DT20261213175028.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "WTT香港总决赛：王艺迪晋级将与孙颖莎会师决赛 中国队锁定女单冠亚军",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-13/U1067P4T8D10747901F107DT20261213174450.jpg",
         "subtitle": "  "
       }
     }
