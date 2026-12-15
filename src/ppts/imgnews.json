@@ -13,6 +13,46 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "海南自贸港中欧班列首发",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/4f7c5972-9d70-4892-8afb-3850f2838637_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U1066P4T8D10748930F107DT20261215143242.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "河北秦皇岛：明长城与双子座流星雨同框",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/c2befe35-ccdb-4f11-93c6-251249552b54_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "内蒙古草原小城锡林浩特：-30℃的寒夜光柱",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/ee5076b7-2c85-4d02-ad4e-42cdd89683fa_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "“拉美最大露天批发市场”巴西圣保罗25街发生严重火灾",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748923F107DT20261215141458.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "双子座流星雨划破天际 闪耀夜空",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748876F107DT20261215115309.jpg",
         "subtitle": "  "
@@ -287,46 +327,6 @@
       "slide": {
         "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U574P4T8D10748041F107DT20261214034035.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "美国迈阿密：华侨华人欢迎习近平主席到访",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U574P4T8D10748040F107DT20261214032747.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "2026世界羽联巡回赛总决赛：韩国组合获男双冠军",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/4b198c70-fabd-4c9a-8049-74245191fa74_zsite.JPG",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "新疆禾木：雪村冬日引客来",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/e238fc02-b31f-4d5d-a301-4e724de4c84b_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "新疆阿勒泰：中外选手竞逐世界野雪巡回赛三星赛场",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/222b29cd-1b97-4a91-a700-8bf33b34dcbe_zsite.jpeg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "贺兰山岩画“走进”银川公交站",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261213/1eef798f-d8af-4f78-8071-6bb46152ef5c_zsite.jpg",
         "subtitle": "  "
       }
     }
