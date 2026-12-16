@@ -7,7 +7,63 @@
       "template": "Cover",
       "slide": {
         "title": "中新社图片新闻",
-        "subtitle": "2026-12-15"
+        "subtitle": "2026-12-16"
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平会见巴西总统卢拉",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-16/U1066P4T8D10749425F107DT20261216074235.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-16/U1066P4T8D10749403F107DT20261216062720.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "纽约时报广场跨年活动进入最后筹备阶段",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-16/U855P4T8D10749394F107DT20261216050958.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/5ffbcb0f-6b0f-44b3-bf59-989f7f73612a_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "走进广东深圳消费电子智造基地 自动化产线高效运转",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/985cff30-b3cd-46c8-9428-e376afcd453b_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "浙江金华：中国戏剧“圈粉”外国友人",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/f1101e46-a465-45f0-b01e-4f01a557b581_zsite.JPG",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "外国友人在浙参访现代农业",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261215/b33ea959-c29b-402d-b986-18768593e829_zsite.JPG",
+        "subtitle": "  "
       }
     },
     {
@@ -271,62 +327,6 @@
       "slide": {
         "title": "习近平会见法国总统马克龙",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U1066P4T8D10748770F107DT20261215095832.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "习近平会见英国首相伯纳姆",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U1066P4T8D10748767F107DT20261215095350.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "会宁5.8级地震救援现场：道路艰难 逆行而上",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U855P4T8D10748723F107DT20261215082013.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "backgroundImage": "http://www.chinanews.com.cn/tp/2026/12-15/U574P4T8D10748692F107DT20261215022212.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "二十国集团领导人第二十一次峰会在迈阿密开幕",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U992P4T8D10748677F107DT20261214231043.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "G20迈阿密峰会国际媒体中心：媒体记者开展工作",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U992P4T8D10748675F107DT20261214230624.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "CBA常规赛：辽宁本钢队战胜天津先行者队",
-        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261214/6b29dec9-35fb-4843-a868-ca9d0e5fe286_zsite.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "G20迈阿密峰会国际媒体中心：媒体记者准备开展报道工作",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-14/U574P4T8D10748669F107DT20261214222433.jpg",
         "subtitle": "  "
       }
     }
