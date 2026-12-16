@@ -13,6 +13,30 @@
     {
       "template": "ImgTitle",
       "slide": {
+        "title": "湖北秭归：橙农雪中抢收“黄金果”",
+        "backgroundImage": "http://i2.chinanews.com.cn/simg/ypt/2026/261216/9974fde5-690e-4543-aa13-bbb199ad8ba7_zsite.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "【这个城市有点潮】湖南岳阳：冬日洞庭湖，迎来“追鸟”季",
+        "backgroundImage": "http://www.chinanews.com.cn/2026/12-16/U893P4T8D10749473F107DT20261216095456.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
+        "title": "北京：密云清水河迎来成群天鹅越冬",
+        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-16/U1132P4T8D10749469F107DT20261216095107.jpg",
+        "subtitle": "  "
+      }
+    },
+    {
+      "template": "ImgTitle",
+      "slide": {
         "title": "习近平会见巴西总统卢拉",
         "backgroundImage": "http://www.chinanews.com.cn/2026/12-16/U1066P4T8D10749425F107DT20261216074235.jpg",
         "subtitle": "  "
@@ -303,30 +327,6 @@
       "slide": {
         "title": "“拉美最大露天批发市场”巴西圣保罗25街发生严重火灾",
         "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748923F107DT20261215141458.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "双子座流星雨划破天际 闪耀夜空",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748876F107DT20261215115309.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "巴西圣保罗一商业区发生火灾 现场浓烟滚滚",
-        "backgroundImage": "http://www.chinanews.com.cn/https/www.chinanews.com.cn/tp/hd2011/2026/12-15/U1132P4T8D10748848F107DT20261215111054.jpg",
-        "subtitle": "  "
-      }
-    },
-    {
-      "template": "ImgTitle",
-      "slide": {
-        "title": "习近平会见法国总统马克龙",
-        "backgroundImage": "http://www.chinanews.com.cn/2026/12-15/U1066P4T8D10748770F107DT20261215095832.jpg",
         "subtitle": "  "
       }
     }
